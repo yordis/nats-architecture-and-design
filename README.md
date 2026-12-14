@@ -144,6 +144,7 @@ This repository captures Architecture, Design Specifications and Feature Guidanc
 |Index|Tags|Description|
 |-----|----|-----------|
 |[ADR-48](adr/ADR-48.md)|jetstream, client, kv, refinement, 2.11|TTL Support for Key-Value Buckets (updating [ADR-8](adr/ADR-8.md))|
+|[ADR-66](adr/ADR-66.md)|server, security, spec, refinement|Server-Initiated Reauthorization with Auth Callout (updating [ADR-26](adr/ADR-26.md))|
 
 ## Security
 
@@ -152,6 +153,7 @@ This repository captures Architecture, Design Specifications and Feature Guidanc
 |[ADR-14](adr/ADR-14.md)|client, security|JWT library free jwt user generation|
 |[ADR-38](adr/ADR-38.md)|server, security|OCSP Peer Verification|
 |[ADR-39](adr/ADR-39.md)|server, security|Certificate Store|
+|[ADR-66](adr/ADR-66.md)|server, security, spec, refinement|Server-Initiated Reauthorization with Auth Callout (updating [ADR-26](adr/ADR-26.md))|
 
 ## Server
 
@@ -187,6 +189,7 @@ This repository captures Architecture, Design Specifications and Feature Guidanc
 |[ADR-56](adr/ADR-56.md)|server, 2.12|JetStream Consistency Models|
 |[ADR-59](adr/ADR-59.md)|server, jetstream, spec|JetStream Stream Sourcing and Mirroring|
 |[ADR-60](adr/ADR-60.md)|jetstream, client, server, 2.14|JetStream reliable stream sourcing/mirroring on WQ/Interest streams (updating [ADR-59](adr/ADR-59.md))|
+|[ADR-66](adr/ADR-66.md)|server, security, spec, refinement|Server-Initiated Reauthorization with Auth Callout (updating [ADR-26](adr/ADR-26.md))|
 
 ## Spec
 
@@ -202,6 +205,7 @@ This repository captures Architecture, Design Specifications and Feature Guidanc
 |[ADR-54](adr/ADR-54.md)|jetstream, client, spec, orbit, kv|KV Codecs (updating [ADR-8](adr/ADR-8.md))|
 |[ADR-57](adr/ADR-57.md)|jetstream, client, spec, kv|KV Subject Transforms (updating [ADR-8](adr/ADR-8.md))|
 |[ADR-59](adr/ADR-59.md)|server, jetstream, spec|JetStream Stream Sourcing and Mirroring|
+|[ADR-66](adr/ADR-66.md)|server, security, spec, refinement|Server-Initiated Reauthorization with Auth Callout (updating [ADR-26](adr/ADR-26.md))|
 
 ## Deprecated
 
